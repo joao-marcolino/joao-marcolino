@@ -1,8 +1,5 @@
 # Welcome, i'm João aka Nexy 🌱
 
-<br/>
-<br/>
-![](https://komarev.com/ghpvc/?username=Nexxyy&color=006bed)
 
 ## Get to know some of the techs I work with
 ### ⚡ Langs
