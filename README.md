@@ -1,8 +1,5 @@
 # Welcome, i'm João aka Nexy 🌱
 
-▸ Creating the unimaginable with <a href="https://github.com/Versatly">@Versatly</a>
-<br/>
-▸ Developing everything that I consider modern and attractive
 <br/>
 <br/>
 ![](https://komarev.com/ghpvc/?username=Nexxyy&color=006bed)
