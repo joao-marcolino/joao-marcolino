@@ -1,4 +1,4 @@
-# Welcome, i'm João aka Nexy 🌱
+# Welcome, i'm João 🌱
 
 
 ## Get to know some of the techs I work with
